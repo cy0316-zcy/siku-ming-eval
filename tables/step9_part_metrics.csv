@@ -1,0 +1,4 @@
+﻿model,accuracy,macro_f1,weighted_f1
+LogisticRegression,0.8002,0.7959,0.8015
+LinearSVC,0.7962,0.7895,0.7966
+RandomForest,0.7263,0.7221,0.7289
