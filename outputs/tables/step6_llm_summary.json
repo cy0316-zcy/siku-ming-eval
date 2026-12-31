@@ -1,0 +1,28 @@
+{
+  "sample_docs": 16,
+  "successful_docs": 16,
+  "failed_docs": 0,
+  "entities": 290,
+  "relations": 250,
+  "entity_types": {
+    "Book": 86,
+    "Author": 62,
+    "Dynasty": 31,
+    "Evaluation": 46,
+    "Part": 3,
+    "Category": 5,
+    "RecordType": 6,
+    "Concept": 46,
+    "Edition": 5
+  },
+  "relation_types": {
+    "撰": 73,
+    "朝代": 24,
+    "版本": 6,
+    "评价": 48,
+    "属部": 14,
+    "属类": 13,
+    "著录": 11,
+    "涉及": 61
+  }
+}
