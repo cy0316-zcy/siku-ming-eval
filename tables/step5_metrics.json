@@ -1,9 +1,0 @@
-{
-  "sentences": 36108,
-  "vocab": 13880,
-  "vector_size": 100,
-  "window": 5,
-  "min_count": 3,
-  "sg": 1,
-  "epochs": 20
-}
