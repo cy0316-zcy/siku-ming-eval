@@ -1,0 +1,6 @@
+streamlit==1.37.1
+numpy<2
+pandas
+scikit-learn
+requests
+zhconv
